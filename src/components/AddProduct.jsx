@@ -31,7 +31,7 @@ const AddProduct = () => {
                     placeholder="Please enter your product"
                     value={newCart}
                     onChange={(e) => setNewCart(e.target.value)}
-                    style={{ width: "600px", padding: "10px 12px" }}
+                    style={{ width: "70%",minWidth:"300px", padding: "10px 12px" }}
                 />
                 <button onClick={addProduct}>Add Product</button>
             </div>
